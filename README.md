@@ -1,4 +1,4 @@
-# Data-Structures---List-Dictionary-Set-Conditional-Statements
+# Data-Structures-List-Dictionary-Set-Conditional-Statements
 ## 📌 Project Overview
 A collection of Python programs demonstrating Lists, Dictionaries, Sets, and Conditional Statements (if, elif, else) with practical examples to strengthen fundamental programming skills
 ## 🎯 Objectives
